@@ -7,35 +7,19 @@ page_1:
   skills_section:
     title: Skillset
     content:
+      Power Systems:
+        - Electricity market simulation and optimization
+        - Power grid modeling
+        - AC circuit analysis
       Software Engineering:
-        - <strong>Python</strong> &middot; Pandas, NumPy, SciPy, Plotly/Dash, Kedro, SQLAlchemy, Pydantic, pytest
-        - <strong>Optimization</strong> &middot; Pyomo, Cbc, GLPK
-        - Go
+        - <strong>Optimization</strong> &middot; Linopy, Pyomo, Cbc, GLPK, PyPSA
+        - <strong>Python</strong> &middot; Pandas, NumPy, SciPy, Plotly
         - Git
         - Linux
         - Docker
         - CI/CD
-        - Relational databases (PostgreSQL) <br> and ORMs
-        - Grafana
-        - Machine learning
-        - MLflow
-        - Basic Rust
-        - Basic Java
+        - SQL and NoSQL databases (PostgreSQL, MongoDB)
         - MATLAB/Simulink and Optimization Toolbox
-      Control Systems:
-        - Modern optimal and digital control
-        - Modeling and simulation
-      Electrical Systems:
-        - Power and signal electronics analysis
-        - Digital design
-        - Microcontrollers and single-board computers
-        - Real-time systems
-  highlights_section:
-    title: Where I Excel
-    content:
-      - Showing initiative in end-to-end problem solving, from conception to deployment
-      - Creating reusable, well-tested, and fast software
-      - Considering all aspects of a problem, from technical to green energy implications
   experiences_section:
     title: Experience
     content:
@@ -44,33 +28,25 @@ page_1:
         institution: Terawatt Infrastructure
         location: Ottawa, ON
         content:
-          - Developing load management software for commercial EV fleet charging sites
-      - name: Optimization Engineer
+          - Validated, improved, and deployed power allocation algorithms at one of the company's newest charging sites, maximizing power delivered to 40 EVs subject to dynamic grid constraints
+      - name: Optimization Engineer II
         period: Feb 2022 &ndash; Feb 2026
         institution: BluWave~ai
         location: Ottawa, ON
         content:
-          - ? Developed, deployed, and maintained an optimization service to reduce strain on the electrical grid by controlling grid-scale batteries and hundreds of EVs, for an ongoing EV Everywhere program with Hydro Ottawa
+          - ? Created an optimization service to recommend <b>optimal day-ahead and real-time DER bids</b> to IESO market participants
+            : - Formulated and solved a <b>profit-maximizing LP problem</b> subject to <b>IESO market rules</b> and commitment constraints
+              - Demonstrated theoretical CA$100k average daily profit using a 1.6-GWh BESS to alleviate summer grid strain in simulation
+          - Used a self-made <b>power system and electricity market simulator</b> to validate performance of optimal bidding strategies over time
+          - ? Modeled the IESO-controlled grid to recreate zonal price swings due to demand peaks and transmission congestion
+            : - Used PyPSA to investigate the effect of a saturated energy storage market on the profit-earning abilities of BESS operators
+          - ? Led development of cloud software to reduce strain on the power grid by controlling grid-scale batteries and hundreds of EVs for an ongoing program with Hydro Ottawa
             : - Created an algorithm that controls EVs&rsquo; charging to consume power when the energy mix is green
           - Developed and deployed software to optimally control a solar-powered hydrogen production and storage system, extending its component lifespan while generating electricity from green hydrogen at high-demand times
-          - ? Collaboratively developed and deployed a cloud service that sends timely and helpful charging station recommendations to EV taxi drivers based on location
-            : - Helped progress the pilot project with the taxi company to the next stage by creating a real-time simulator of EV taxi fleet operations, showcased at <a href="https://www.cop28.com/en/" style="color:inherit">COP28</a>
-          - ? Developed and deployed prototype optimizers of electric bus charging operations for multiple transit agencies in simulation
-            : - Created optimization models for peak-shaving and energy cost minimization in a model predictive control scheme, used in a simulation study for many Ontario school bus depots
-          - Created a library used by multiple projects for testing smart grid control software in a variety of simulated environments
-          - Created, evaluated, and deployed novel load predictors for Mumbai and Prince Edward Island (which outperformed LGBM by 17%)
-          - Completed a 10-MW grid-scale battery peak-shaving study for the city of St. John&rsquo;s grid
+          - Authored a library used by multiple projects for testing smart grid control software in a variety of simulated environments
+          - Improved power-purchasing capabilities of two utility customers by creating, evaluating, and deploying novel load predictors, outperforming the competitor model by up to 17%
+          - Demonstrated LP-based peak shaving in a simulated Newfoundland and Labrador grid in non-ideal conditions
           - Co-inventor on <a href="https://patents.google.com/?inventor=Keegan+Michael+John+GREEN" style="color:inherit">five patents</a>, including for the real-time, data-driven minimization of cost and greenhouse gas emissions with EV charging stations
-      - name: Systems Engineering Co-op
-        period: Sep &ndash; Dec 2020
-        institution: Jastram Engineering
-        location: Vancouver, BC
-        content:
-          - "For steering systems on naval frigates:":
-              - Developed documentation for security, safety, risk management, and failure analysis
-              - Verified conformance of electrical systems to NATO standards
-              - Successfully performed vibration analysis for hydraulic power units in Python
-page_2:
   qualifications_section:
     title: Education
     content:
@@ -79,34 +55,31 @@ page_2:
         institution: Simon Fraser University
         location: Vancouver, BC
         content:
-          - 3.67 CGPA; President&rsquo;s Honour Roll, three-time Dean&rsquo;s Honour Roll
-          - 4.33 GPA in statistics and engineering optimization courses
+          - 4.33 GPA in engineering optimization
+          - President&rsquo;s Honour Roll, three-time Dean&rsquo;s Honour Roll student
+page_2:
   projects_section:
-    title: Personal Projects
+    title: Projects
     content:
+      - name: '<a href="https://raw.githubusercontent.com/keeganmjgreen/ontario_electricity_market/main/how_electricity_markets_work.pdf">Article: Introduction to Wholesale Electricity Markets</a>'
+        period: Dec 2025 &ndash; April 2026
+        content:
+          - A technical explainer on the economic and power system principles that drive electricity market operation
+          - Covers marginal pricing, transmission congestion, elastic load, the market clearing process
+      - name: '<a href="https://keeganmjgreen.github.io/how_phasors_work/grid-modeling/">Textbook: How Phasors Work</a>'
+        period: Oct 2026 &ndash; Present
+        content:
+          - Electrical engineering book about analysis of AC circuits and power grids
+          - A knowledge base for optimal power flow, unit commitment, and other topics integral to electricity market dispatch
       - name: <a href="https://keeganmjgreen.github.io/green_airliner/index.html">Simulation of Mid-Air Refueling of a Hydrogen-Powered Airliner</a>
         period: 2023 &ndash; Present
         content:
           - Design and <a href="https://keeganmjgreen.github.io/green_airliner/3_feasibility_studies/3_feasibility_studies.html">feasibility study</a> determining how to refuel a sustainably-powered commercial airliner
           - Developed a <a href="https://keeganmjgreen.github.io/green_airliner/4_simulation/4_simulation.html">3D computer simulation</a> of mid-air refueling by cargo UAVs
-          - Created a flight controller <a href="https://medium.com/@keeganmjgreen/flight-controller-ui-mockup-for-mid-air-refueling-of-an-electric-airliner-d6fb8ba6dd5d">UI mockup</a>
-      - name: Author of Multiple Python Libraries
-        period: 2024 &ndash; Present
-        content:
-          - Applications span <a href="https://keeganmjgreen.github.io/signal_perfect/">signal resampling</a>, <a href="https://keeganmjgreen.github.io/papaya/">Pandas/dataclasses interoperability</a>, and ease of writing <a href="https://keeganmjgreen.github.io/decision_tracker/">explainable, traceable, and auditable Python programs</a>
-      - name: <a href="https://photos.app.goo.gl/wD3Qo23V8P8Yhnq37">Series About Energy, Renewables, and Climate Change</a>
-        period: 2022 &ndash; Present
-        content:
-          - A series of web postings of interesting, significant, and actionable facts and pieces of information about energy, renewables, and fighting climate change
-      - name: <a href="https://github.com/keeganmjgreen/python-cluedo">Cluedo Game Simulator and AI Assistant</a>
-        period: "2023"
-        content:
-          - Wrote software guaranteed to beat human players at Cluedo by solving the game as a Boolean satisfiability problem
-          - Made an interactive player dashboard to visualize game and simulation results
       - name: <a href="https://medium.com/@keeganmjgreen/iot-integration-of-a-hydroponic-farm-f9b4fefc8922">IoT Integration of a Hydroponic Farm</a>
         period: 2022 &ndash; 2023
         content:
-          - Created an IoT dashboard and Python-based interface for remote monitoring & control
+          - Created an IoT dashboard for remote monitoring and control
           - Developed a farm process model for minimizing consumption of energy and resources
           - Completed the first phase on-time to successfully control the farm across Canada
       - name: Energy Yield Model of a Gas Turbine
