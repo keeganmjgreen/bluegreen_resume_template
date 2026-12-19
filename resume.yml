@@ -67,7 +67,7 @@ page_2:
           - A technical explainer on the economic and power system principles that drive electricity market operation
           - Covers marginal pricing, transmission congestion, elastic load, the market clearing process
       - name: '<a href="https://keeganmjgreen.github.io/how_phasors_work/grid-modeling/">Textbook: How Phasors Work</a>'
-        period: Oct 2026 &ndash; Present
+        period: Oct 2025 &ndash; Present
         content:
           - Electrical engineering book about analysis of AC circuits and power grids
           - A knowledge base for optimal power flow, unit commitment, and other topics integral to electricity market dispatch
